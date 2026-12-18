@@ -29,8 +29,8 @@ From: [A plant tethering system for the functional study of protein-RNA interact
 ---
 #### Software Tools
 
-<b>New BioConda Package!!<b> DNA Methylation Analysis - Bisulfite Amplicon sequencing (BSAS-seq) [Link](https://anaconda.org/channels/bioconda/packages/bisulfiteampliconseq/overview)
-Analyze Bisulfite Amplicon sequencing reads, map reads using methylpy, generate allC files, count methylation percentage, coverage and stats. <b>NEW - Publication Ready Figure Generation! <b>
+<b>New BioConda Package!!</b> DNA Methylation Analysis - Bisulfite Amplicon sequencing (BSAS-seq) [Link](https://anaconda.org/channels/bioconda/packages/bisulfiteampliconseq/overview)
+Analyze Bisulfite Amplicon sequencing reads, map reads using methylpy, generate allC files, count methylation percentage, coverage and stats. <b>NEW - Publication Ready Figure Generation! </b>
 
 [Analyze CRISPR knock-in insertion junctions with amplicon sequencing](https://github.com/sandaruwanrat/CRISPR_Amplicon_Seq_Analysis/tree/main) - Analyze the CRISPR junction intactness using GATK on amplicon reads and visualize basepair insertions and deletions.
 
